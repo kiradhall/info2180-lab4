@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root{
+  --defaultFontFamily: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, "Noto Sans", sans-serif ;
+}
+
+body {
+    background-color: rgb(231, 231, 231);
+}
+
+header {
+    background-color:#0081B0;
+    text-align: center;
+    color: white;
+    padding:1px;
+    font-family: 'Bungee' , var(--defaultFontFamily);
+    font-size: 30px;
+}
+
+main {
+    padding-left: 100px;
+    padding-right: 100px;
+    font-family: 'Rubik', var(--defaultFontFamily);
+}
+
+.search {
+    padding: 10px;
+    font-family: var(--defaultFontFamily);
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 0.02fr 1fr;
+    grid-row: 1fr;
+    grid-template-areas: 
+        "text . btn";
+}
+
+input {
+    all:unset;
+}
+
+.textbox {
+    grid-area: text;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+button {
+    all:unset;
+}
+
+.btn {
+    grid-area: btn;
+    background-color: red;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.info {
+    border-bottom: 1px solid rgb(194, 193, 193);
+    padding: 10px;
+}
+
+#result {
+    padding: 15px;
+}
+
+#result.not-found {
+    color:red;
+}
+
+#result.found {
+    color: black;
+}

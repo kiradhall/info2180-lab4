@@ -66,8 +66,16 @@ $superheroes = [
 
 ?>
 
-<ul>
+<ul id = "list">
 <?php foreach ($superheroes as $superhero): ?>
   <li><?= $superhero['alias']; ?></li>
 <?php endforeach; ?>
 </ul>
+
+<?php foreach ($superheroes as $superhero): ?>
+<div id = <?= $superhero['id']; ?>  >
+    <h3><?= $superhero['alias']; ?></h3>
+    <h4>A.K.A <?= $superhero['name']; ?></h4>
+    <p><?= $superhero['biography']; ?></p>
+</div>
+<?php endforeach; ?>
